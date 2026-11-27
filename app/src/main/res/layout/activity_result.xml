@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="12dp">
+
+    <TextView android:id="@+id/tvSummary" style="@style/Text.Title"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="8dp" />
+
+    <LinearLayout android:id="@+id/bannerRedirect"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="8dp" android:background="@drawable/bg_banner_ok"
+        android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+        <TextView android:id="@+id/tvRedirect" style="@style/Text.Title"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="horizontal">
+            <Button style="@style/Button.Primary" android:id="@+id/btnApplyNow"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Apply Now" />
+            <Button style="@style/Button.Outline" android:id="@+id/btnCancelRedirect"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginStart="8dp"
+                android:text="@string/btn_cancel_redirect" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvEmpty" style="@style/Text.Body"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="12dp" android:visibility="gone"
+        android:text="Based on the grades entered, you do not yet meet the minimum entry requirements for the SPM-based programmes. Please contact the GMI Admission Office to discuss alternative pathways (e.g. bridging or other qualifications)." />
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvEligible"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView style="@style/Text.Body" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="8dp"
+        android:text="@string/result_note" android:textSize="11sp" />
+</LinearLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToPadding="false" android:clipChildren="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp"
+        android:clipToPadding="false" android:clipChildren="false">
+
+        <!-- LOGO -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="vertical" android:padding="8dp">
+            <ImageView android:layout_width="150dp" android:layout_height="106dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/gmi_logo" android:contentDescription="GMI logo" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:text="@string/app_name"
+                android:textColor="@color/gmi_blue_dark" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="@string/tagline"
+                android:textColor="@color/text_secondary" android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- ABOUT GMI -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="18dp" app:cardElevation="5dp" app:cardBackgroundColor="@color/white"
+            app:strokeWidth="1dp" app:strokeColor="#C5CDDC">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView style="@style/Text.Title" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="About GMI" />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="The German-Malaysian Institute (GMI) was established in 1991 as a joint venture between the Governments of Malaysia and Germany. Its founders are Majlis Amanah Rakyat (MARA) and the Malaysian German Chamber of Commerce and Industry (MGCC)." />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="GMI offers Pre-University programmes (GUFP Foundation, GAPP and GCE A Level), a Bachelor of Electrical Engineering Technology with Honours, Diploma programmes in Electrical, Mechanical and Computer &amp; Information, Short Courses and German Dual Vocational Training (GDVT), all built on hands-on, practice-based German-style training (70% practical, 30% theory). The campus has been in Kajang, Selangor since 2008." />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ABOUT THIS APP -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            app:cardCornerRadius="18dp" app:cardElevation="5dp" app:cardBackgroundColor="@color/white"
+            app:strokeWidth="1dp" app:strokeColor="#C5CDDC">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView style="@style/Text.Title" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="About this app" />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="The German-Malaysian Institute app helps future students browse GMI Diploma, GAPP and GUFP programmes, check eligibility using their SPM results, and go straight to the GMI application form.\n\nVersion 2.0\nDeveloped by: [Student 1], [Student 2], [Student 3]" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

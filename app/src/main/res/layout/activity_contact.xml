@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToPadding="false" android:clipChildren="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp"
+        android:clipToPadding="false" android:clipChildren="false">
+
+        <!-- CONTACT US -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp" app:cardElevation="5dp" app:cardBackgroundColor="@color/white"
+            app:strokeWidth="1dp" app:strokeColor="#C5CDDC">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView style="@style/Text.Title" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Contact Us" />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="Address\nJalan Ilmiah, Taman Universiti,\n43000 Kajang, Selangor, Malaysia" />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="Phone\n03-8921 9000" />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="Email\nmarketing@gmi.edu.my" />
+                <TextView style="@style/Text.Body" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    android:text="Website\nwww.gmi.edu.my" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:orientation="horizontal">
+                    <Button style="@style/Button.Navy" android:id="@+id/btnCall"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Call GMI" />
+                    <Button style="@style/Button.Navy" android:id="@+id/btnWhatsApp"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="4dp" android:text="WhatsApp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button style="@style/Button.Navy" android:id="@+id/btnEmail"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Send Email" />
+                    <Button style="@style/Button.Navy" android:id="@+id/btnMap"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="4dp" android:text="Open in Maps" />
+                </LinearLayout>
+                <Button style="@style/Button.Outline" android:id="@+id/btnWebsite"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Visit Website" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- FOLLOW US -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            app:cardCornerRadius="18dp" app:cardElevation="5dp" app:cardBackgroundColor="@color/white"
+            app:strokeWidth="1dp" app:strokeColor="#C5CDDC">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView style="@style/Text.Title" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Follow Us" />
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:orientation="horizontal">
+                    <Button style="@style/Button.Outline" android:id="@+id/btnFacebook"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Facebook" />
+                    <Button style="@style/Button.Outline" android:id="@+id/btnInstagram"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="4dp" android:text="Instagram" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button style="@style/Button.Outline" android:id="@+id/btnTiktok"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginEnd="4dp" android:text="TikTok" />
+                    <Button style="@style/Button.Outline" android:id="@+id/btnYoutube"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="4dp" android:text="YouTube" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:orientation="horizontal">
+                    <Button style="@style/Button.Outline" android:id="@+id/btnLinkedin"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginEnd="4dp" android:text="LinkedIn" />
+                    <Button style="@style/Button.Outline" android:id="@+id/btnX"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="4dp" android:text="X (Twitter)" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

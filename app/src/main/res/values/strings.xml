@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">German-Malaysian Institute</string>
+    <string name="tagline">Best German Technology TVET Institute</string>
+    <string name="menu_courses">Programmes</string>
+    <string name="menu_courses_sub">Diploma, GAPP &amp; GUFP</string>    <string name="menu_eligibility">Eligibility Check</string>
+    <string name="menu_eligibility_sub">Enter your SPM results</string>
+    <string name="menu_contact">Contact Us</string>
+    <string name="menu_contact_sub">Call, email or find us on the map</string>
+    <string name="menu_about">About Us</string>
+    <string name="menu_about_sub">Who we are</string>
+    <string name="elig_intro">Select your SPM / equivalent grade for each subject. Choose \"Not taken\" if you did not sit the subject.</string>
+    <string name="btn_check">Check Eligibility</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_apply">Apply Form</string>
+    <string name="btn_details">View Details</string>
+    <string name="btn_cancel_redirect">Cancel redirect</string>
+    <string name="result_note">Eligibility is checked for SPM-based programmes (Diploma, GUFP and GAPP). Degree, Short Courses, GCE A Level and GDVT use different entry routes - see each programme page.</string>
+    <string name="disclaimer">Information is based on the GMI website and may change. Please confirm with the GMI Admission Office before applying.</string>
+    <string name="menu_contact_about">Contact Us &amp; About Us</string>
+    <string name="menu_contact_about_sub">Reach us, follow us and learn about GMI</string>
+</resources>

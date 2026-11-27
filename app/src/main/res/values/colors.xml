@@ -1,0 +1,18 @@
+<resources>
+    <color name="gmi_red">#D71920</color>
+    <color name="gmi_red_dark">#A30F15</color>
+    <color name="gmi_blue">#1450B4</color>
+    <color name="gmi_blue_dark">#082B6B</color>
+    <color name="gmi_charcoal">#000000</color>
+    <color name="gmi_charcoal_light">#1C1C1C</color>
+    <color name="gmi_navy">#000000</color>
+    <color name="surface">#DDE3EE</color>    <color name="blue_soft">#E6EEFB</color>
+    <color name="red_soft">#FDEBEC</color>
+    <color name="divider">#DCE4F2</color>
+    <color name="text_primary">#0B0B0F</color>
+    <color name="text_secondary">#555B66</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_blue_grey">#4A6491</color>
+    <color name="card_red_grey">#A8575C</color>
+    <color name="card_dark_grey">#4B5058</color>
+</resources>
